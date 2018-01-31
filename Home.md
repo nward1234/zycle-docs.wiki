@@ -1,6 +1,6 @@
 Welcome to the zycle-docs wiki!
 
-* 
+* [Plans for the first Zycle Hackfest](https://github.com/nward1234/zycle-docs/wiki/Plans-for-the-first-Zycle-Hackfest)
 
 * We use Github Issues, Milestones and Boards in this git repo to manage our work for the Zycle work. See the *Issues* tab above and also watch the short [Professional Guides: Managing Projects video](https://www.youtube.com/watch?v=nI5VdsVl0FM). 
 

@@ -23,3 +23,4 @@ Here’s a good [video about Mob Programming on infoq.com](https://www.infoq.com
 * Decide on start and end time
 * Draft backlog of Issues here in github in terms of functionality
 * Investigate software licensing concerns
+* Prepare and distribute invite

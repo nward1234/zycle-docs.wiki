@@ -15,7 +15,8 @@ Here’s a good [video about Mob Programming on infoq.com](https://www.infoq.com
 
 ## TODO List
 
-* Decide on a way to allow people to participate remotely. Either live streaming and/or online meeting to share the screen. 
+* Decide on a way to allow people to participate remotely. Either live streaming and/or online meeting to share the screen.
+  * Solution should also include recording capability for both live streaming video of the meeting as well as recording of the online meeting.
 * Need chat tool, such as Slack or Flock (See [Flock vs Slack comparison](https://flock.com/flock-vs-slack/?sub3=campaign_id%3Aacq-slack-US~source%3Agoog-sem-cpc~sub_campaign%3Aawareness&ref_id=3I9nUijrYyRUNP8G))
 * Decide on location for the hackfest
   * We need a place with a projector or large TV screen for the Mob Programming

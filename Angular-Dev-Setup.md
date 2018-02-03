@@ -20,3 +20,10 @@ See also:
 $ nvm install node
 $ nvm use node
 ```
+
+### Install the Angular Command Line Interface (CLI)
+
+```
+$ npm install -g @angular/cli
+```
+

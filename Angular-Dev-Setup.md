@@ -1,6 +1,8 @@
 
 *The following instructions are for MAC OS and may work on Linux.*
 
+See also: [Angular QuickStart](https://angular.io/guide/quickstart)
+
 ### Install Node Version Manager (NVM)
 
 ```

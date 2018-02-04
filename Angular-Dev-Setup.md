@@ -41,7 +41,7 @@ $ ng new my-app
 $ ng serve
 ```
 
-* Go to [http://localhost:4200/] in a browser
+* Go to (http://localhost:4200/) in a browser
 
 ### Run unit and functional tests
 

@@ -29,19 +29,11 @@ $ nvm use node
 $ npm install -g @angular/cli
 ```
 
-### Creating a new Angular project using the Angular CLI
+### Create a new Angular project using the Angular CLI
 
 ```
 $ ng new my-app
 ```
-
-### Running the App
-
-```
-$ ng serve
-```
-
-* Go to http://localhost:4200/ in a browser
 
 ### Run unit and functional tests
 
@@ -49,3 +41,11 @@ $ ng serve
 $ ng test
 $ ng e2e
 ```
+
+### Run the App
+
+```
+$ ng serve
+```
+
+* Go to http://localhost:4200/ in a browser

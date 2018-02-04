@@ -35,6 +35,14 @@ $ npm install -g @angular/cli
 $ ng new my-app
 ```
 
+### Running the App
+
+```
+$ ng serve
+```
+
+* Go to [http://localhost:4200/] in a browser
+
 ### Run unit and functional tests
 
 ```

@@ -29,3 +29,15 @@ $ nvm use node
 $ npm install -g @angular/cli
 ```
 
+### Creating a new Angular project using the Angular CLI
+
+```
+$ ng new my-app
+```
+
+### Run unit and functional tests
+
+```
+$ ng test
+$ ng e2e
+```
